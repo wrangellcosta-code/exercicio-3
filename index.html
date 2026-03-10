@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Usuário</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div>
+        <div>
+            <form action="banco.php" method="post">
+            <h1>Cadastrar usuário </h1>
+            <fieldset>
+            <legend>2. Cadastro de Clente</legend>
+            <label for="txtnome">Nome Completo:</label>
+            <input type="text" name="nome" id="txtnome">
+            <label for="txtemail">Email:</label>
+            <input type="text" name="email" id="txtemail">
+            <label for="txtsenha">Senha:</label>
+            <input type="password" name="senha" id="txtsenha">
+            <label for="txtconfirma">Confirme senha:</label>
+            <input type="password" name="confirmar" id="txtconfirma">
+            <label for="">Idade:</label>
+            <input type="radio" name="Idade" id="rdoAcima18">
+            <label for="rdoAcima18">Acima de 18 anos</label>
+            <input type="radio" name="Idade" id="rdoAbaixo18">
+            <label for="rdoAbaixo18">Abaixo de 18 anos</label>
+
+            </fieldset>
+            <!-- SEGUNDA PARTE -->
+            <fieldset>
+                <legend>2. Perfil</legend>
+                <textarea name="descricao" id="descricao"></textarea>
+                <label for="txtperfil">Perfil Trabalho:</label>
+                <select name="trabalho" id="slctrabalho">
+                    <optgroup label="Web">
+                        <option value="frontend_developer">Front-End Developer</option>
+                        <option value="backend_developer">Back-End Developer</option>
+                        <option value="php_developer">PHP Developer</option>
+                    </optgroup>
+                    <optgroup label="Mobile">
+                        <option value="android_developer">Android Developer</option>
+                        <option value="ios_developer">IOS Developer</option>
+                    </optgroup>
+                    <optgroup label="Rede">
+                        <option value="seguranca">Segurança de Dados</option>
+                        <option value="infra">Infra</option>
+                    </optgroup>
+                </select>
+                <!-- <select name="Trabalho" id="Perfil">
+                    <option value="FrontEnd">Front-End Developer</option>
+                    <option value="BackEnd">Back-End Developer</option>
+                    <option value="FullStack">FullStack Developer</option>
+                </select> -->
+                <label for="">Interesses:</label>
+                <input type="checkbox" name="programador" id="chckprogramador" value="interesse_programador">
+                <label for="Programador">Programador</label>
+                <br>
+                <input type="checkbox" name="design" id="chckdesign" value="interesse_design">
+                <label for="chckdesign">Design</label><br>
+                <input type="checkbox" name="analista" id="chckanalista" value="interesse_analista">
+                <label for="chckanalista">Analista</label>
+            </fieldset>
+            <br>
+            <button type="submit">Enviar dados</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
